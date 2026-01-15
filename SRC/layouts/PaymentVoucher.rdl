@@ -1,0 +1,152 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2016/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <AutoRefresh>0</AutoRefresh>
+  <DataSources>
+    <DataSource Name="DataSource">
+      <ConnectionProperties>
+        <DataProvider>SQL</DataProvider>
+        <ConnectString />
+      </ConnectionProperties>
+      <rd:SecurityType>None</rd:SecurityType>
+    </DataSource>
+  </DataSources>
+  <ReportSections>
+    <ReportSection>
+      <Body>
+        <Height>2in</Height>
+        <Style />
+      </Body>
+      <Width>6.5in</Width>
+      <Page>
+        <Style />
+      </Page>
+    </ReportSection>
+  </ReportSections>
+  <Code>Public Function BlankZero(ByVal Value As Decimal)
+    if Value = 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankPos(ByVal Value As Decimal)
+    if Value &gt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankZeroAndPos(ByVal Value As Decimal)
+    if Value &gt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNeg(ByVal Value As Decimal)
+    if Value &lt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNegAndZero(ByVal Value As Decimal)
+    if Value &lt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+</Code>
+  <Language>=User!Language</Language>
+  <ConsumeContainerWhitespace>true</ConsumeContainerWhitespace>
+  <rd:ReportUnitType>Inch</rd:ReportUnitType>
+  <rd:ReportID>0eeb6585-38ae-40f1-885b-8d50088d51b4</rd:ReportID>
+  <DataSets>
+    <DataSet Name="DataSet_Result">
+      <Fields>
+        <Field Name="CompanyLogo">
+          <DataField>CompanyLogo</DataField>
+        </Field>
+        <Field Name="Currency2">
+          <DataField>Currency2</DataField>
+        </Field>
+        <Field Name="PayTo">
+          <DataField>PayTo</DataField>
+        </Field>
+        <Field Name="BALEAmount">
+          <DataField>BALEAmount</DataField>
+        </Field>
+        <Field Name="BALEAmountFormat">
+          <DataField>BALEAmountFormat</DataField>
+        </Field>
+        <Field Name="BALEReference">
+          <DataField>BALEReference</DataField>
+        </Field>
+        <Field Name="BALEDate">
+          <DataField>BALEDate</DataField>
+        </Field>
+        <Field Name="chequeTransferNo">
+          <DataField>chequeTransferNo</DataField>
+        </Field>
+        <Field Name="CheckTransferDate">
+          <DataField>CheckTransferDate</DataField>
+        </Field>
+        <Field Name="Narration">
+          <DataField>Narration</DataField>
+        </Field>
+        <Field Name="RsNumberText1NumberText2">
+          <DataField>RsNumberText1NumberText2</DataField>
+        </Field>
+        <Field Name="Currency">
+          <DataField>Currency</DataField>
+        </Field>
+        <Field Name="UserName">
+          <DataField>UserName</DataField>
+        </Field>
+        <Field Name="BALEBank">
+          <DataField>BALEBank</DataField>
+        </Field>
+        <Field Name="BALEExtDocdate">
+          <DataField>BALEExtDocdate</DataField>
+        </Field>
+        <Field Name="DocType">
+          <DataField>DocType</DataField>
+        </Field>
+        <Field Name="DocNo">
+          <DataField>DocNo</DataField>
+        </Field>
+        <Field Name="Date2">
+          <DataField>Date2</DataField>
+        </Field>
+        <Field Name="VendInvNo">
+          <DataField>VendInvNo</DataField>
+        </Field>
+        <Field Name="Description">
+          <DataField>Description</DataField>
+        </Field>
+        <Field Name="AmountToApply">
+          <DataField>AmountToApply</DataField>
+        </Field>
+        <Field Name="AmountToApplyFormat">
+          <DataField>AmountToApplyFormat</DataField>
+        </Field>
+        <Field Name="DVLEDocument_Type">
+          <DataField>DVLEDocument_Type</DataField>
+        </Field>
+        <Field Name="DVLEDocument_No_">
+          <DataField>DVLEDocument_No_</DataField>
+        </Field>
+        <Field Name="DVLEAmount">
+          <DataField>DVLEAmount</DataField>
+        </Field>
+        <Field Name="DVLEAmountFormat">
+          <DataField>DVLEAmountFormat</DataField>
+        </Field>
+      </Fields>
+      <Query>
+        <DataSourceName>DataSource</DataSourceName>
+        <CommandText />
+      </Query>
+    </DataSet>
+  </DataSets>
+</Report>

@@ -1,0 +1,188 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2016/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <AutoRefresh>0</AutoRefresh>
+  <DataSources>
+    <DataSource Name="DataSource">
+      <ConnectionProperties>
+        <DataProvider>SQL</DataProvider>
+        <ConnectString />
+      </ConnectionProperties>
+      <rd:SecurityType>None</rd:SecurityType>
+    </DataSource>
+  </DataSources>
+  <ReportSections>
+    <ReportSection>
+      <Body>
+        <Height>2in</Height>
+        <Style />
+      </Body>
+      <Width>6.5in</Width>
+      <Page>
+        <Style />
+      </Page>
+    </ReportSection>
+  </ReportSections>
+  <Code>Public Function BlankZero(ByVal Value As Decimal)
+    if Value = 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankPos(ByVal Value As Decimal)
+    if Value &gt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankZeroAndPos(ByVal Value As Decimal)
+    if Value &gt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNeg(ByVal Value As Decimal)
+    if Value &lt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNegAndZero(ByVal Value As Decimal)
+    if Value &lt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+</Code>
+  <Language>=User!Language</Language>
+  <ConsumeContainerWhitespace>true</ConsumeContainerWhitespace>
+  <rd:ReportUnitType>Inch</rd:ReportUnitType>
+  <rd:ReportID>0eeb6585-38ae-40f1-885b-8d50088d51b4</rd:ReportID>
+  <DataSets>
+    <DataSet Name="DataSet_Result">
+      <Fields>
+        <Field Name="AccountType">
+          <DataField>AccountType</DataField>
+        </Field>
+        <Field Name="Account_Type">
+          <DataField>Account_Type</DataField>
+        </Field>
+        <Field Name="AccountNo">
+          <DataField>AccountNo</DataField>
+        </Field>
+        <Field Name="AccountCode">
+          <DataField>AccountCode</DataField>
+        </Field>
+        <Field Name="ArabicName">
+          <DataField>ArabicName</DataField>
+        </Field>
+        <Field Name="OpeningBalanceCredit">
+          <DataField>OpeningBalanceCredit</DataField>
+        </Field>
+        <Field Name="OpeningBalanceCreditFormat">
+          <DataField>OpeningBalanceCreditFormat</DataField>
+        </Field>
+        <Field Name="OpeningBalanceDebit">
+          <DataField>OpeningBalanceDebit</DataField>
+        </Field>
+        <Field Name="OpeningBalanceDebitFormat">
+          <DataField>OpeningBalanceDebitFormat</DataField>
+        </Field>
+        <Field Name="OpenBalCredit">
+          <DataField>OpenBalCredit</DataField>
+        </Field>
+        <Field Name="OpenBalCreditFormat">
+          <DataField>OpenBalCreditFormat</DataField>
+        </Field>
+        <Field Name="OpenBalDebit">
+          <DataField>OpenBalDebit</DataField>
+        </Field>
+        <Field Name="OpenBalDebitFormat">
+          <DataField>OpenBalDebitFormat</DataField>
+        </Field>
+        <Field Name="PYOpeningBalanceCredit">
+          <DataField>PYOpeningBalanceCredit</DataField>
+        </Field>
+        <Field Name="PYOpeningBalanceCreditFormat">
+          <DataField>PYOpeningBalanceCreditFormat</DataField>
+        </Field>
+        <Field Name="PYOpeningBalanceDebit">
+          <DataField>PYOpeningBalanceDebit</DataField>
+        </Field>
+        <Field Name="PYOpeningBalanceDebitFormat">
+          <DataField>PYOpeningBalanceDebitFormat</DataField>
+        </Field>
+        <Field Name="NetChargeCredit">
+          <DataField>NetChargeCredit</DataField>
+        </Field>
+        <Field Name="NetChargeCreditFormat">
+          <DataField>NetChargeCreditFormat</DataField>
+        </Field>
+        <Field Name="NetChargeDebit">
+          <DataField>NetChargeDebit</DataField>
+        </Field>
+        <Field Name="NetChargeDebitFormat">
+          <DataField>NetChargeDebitFormat</DataField>
+        </Field>
+        <Field Name="PYNetChargeCredit">
+          <DataField>PYNetChargeCredit</DataField>
+        </Field>
+        <Field Name="PYNetChargeCreditFormat">
+          <DataField>PYNetChargeCreditFormat</DataField>
+        </Field>
+        <Field Name="PYNetChargeDebit">
+          <DataField>PYNetChargeDebit</DataField>
+        </Field>
+        <Field Name="PYNetChargeDebitFormat">
+          <DataField>PYNetChargeDebitFormat</DataField>
+        </Field>
+        <Field Name="CloseBalanceCredit">
+          <DataField>CloseBalanceCredit</DataField>
+        </Field>
+        <Field Name="CloseBalanceCreditFormat">
+          <DataField>CloseBalanceCreditFormat</DataField>
+        </Field>
+        <Field Name="CloseBalanceDebit">
+          <DataField>CloseBalanceDebit</DataField>
+        </Field>
+        <Field Name="CloseBalanceDebitFormat">
+          <DataField>CloseBalanceDebitFormat</DataField>
+        </Field>
+        <Field Name="PYCloseBalanceCredit">
+          <DataField>PYCloseBalanceCredit</DataField>
+        </Field>
+        <Field Name="PYCloseBalanceCreditFormat">
+          <DataField>PYCloseBalanceCreditFormat</DataField>
+        </Field>
+        <Field Name="PYCloseBalanceDebit">
+          <DataField>PYCloseBalanceDebit</DataField>
+        </Field>
+        <Field Name="PYCloseBalanceDebitFormat">
+          <DataField>PYCloseBalanceDebitFormat</DataField>
+        </Field>
+        <Field Name="StartDate">
+          <DataField>StartDate</DataField>
+        </Field>
+        <Field Name="EndDate">
+          <DataField>EndDate</DataField>
+        </Field>
+        <Field Name="CompanyLogo">
+          <DataField>CompanyLogo</DataField>
+        </Field>
+        <Field Name="GLFilter">
+          <DataField>GLFilter</DataField>
+        </Field>
+        <Field Name="DatefilterText">
+          <DataField>DatefilterText</DataField>
+        </Field>
+      </Fields>
+      <Query>
+        <DataSourceName>DataSource</DataSourceName>
+        <CommandText />
+      </Query>
+    </DataSet>
+  </DataSets>
+</Report>

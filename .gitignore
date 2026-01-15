@@ -1,0 +1,14 @@
+# Business Central
+.alpackages/
+*.app
+
+# VS Code
+.vscode/.alcache/
+.vscode/*.json
+
+# Generated
+GeneratedPermission.permissionset.al
+
+# OS
+.DS_Store
+Thumbs.db

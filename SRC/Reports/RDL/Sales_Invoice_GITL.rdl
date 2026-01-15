@@ -1,0 +1,524 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2016/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <AutoRefresh>0</AutoRefresh>
+  <DataSources>
+    <DataSource Name="DataSource">
+      <ConnectionProperties>
+        <DataProvider>SQL</DataProvider>
+        <ConnectString />
+      </ConnectionProperties>
+      <rd:SecurityType>None</rd:SecurityType>
+    </DataSource>
+  </DataSources>
+  <ReportSections>
+    <ReportSection>
+      <Body>
+        <Height>2in</Height>
+        <Style />
+      </Body>
+      <Width>6.5in</Width>
+      <Page>
+        <Style />
+      </Page>
+    </ReportSection>
+  </ReportSections>
+  <Code>Public Function BlankZero(ByVal Value As Decimal)
+    if Value = 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankPos(ByVal Value As Decimal)
+    if Value &gt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankZeroAndPos(ByVal Value As Decimal)
+    if Value &gt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNeg(ByVal Value As Decimal)
+    if Value &lt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNegAndZero(ByVal Value As Decimal)
+    if Value &lt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+</Code>
+  <Language>=User!Language</Language>
+  <ConsumeContainerWhitespace>true</ConsumeContainerWhitespace>
+  <rd:ReportUnitType>Inch</rd:ReportUnitType>
+  <rd:ReportID>0eeb6585-38ae-40f1-885b-8d50088d51b4</rd:ReportID>
+  <DataSets>
+    <DataSet Name="DataSet_Result">
+      <Fields>
+        <Field Name="QR_Code">
+          <DataField>QR_Code</DataField>
+        </Field>
+        <Field Name="Bill_to_Address">
+          <DataField>Bill_to_Address</DataField>
+        </Field>
+        <Field Name="Bill_to_Name">
+          <DataField>Bill_to_Name</DataField>
+        </Field>
+        <Field Name="Bill_to_Address_2">
+          <DataField>Bill_to_Address_2</DataField>
+        </Field>
+        <Field Name="Bill_to_Contact_No_">
+          <DataField>Bill_to_Contact_No_</DataField>
+        </Field>
+        <Field Name="printRate">
+          <DataField>printRate</DataField>
+        </Field>
+        <Field Name="Bill_to_Contact">
+          <DataField>Bill_to_Contact</DataField>
+        </Field>
+        <Field Name="No">
+          <DataField>No</DataField>
+        </Field>
+        <Field Name="email">
+          <DataField>email</DataField>
+        </Field>
+        <Field Name="phone">
+          <DataField>phone</DataField>
+        </Field>
+        <Field Name="cell">
+          <DataField>cell</DataField>
+        </Field>
+        <Field Name="fax">
+          <DataField>fax</DataField>
+        </Field>
+        <Field Name="vat">
+          <DataField>vat</DataField>
+        </Field>
+        <Field Name="Posting_Date">
+          <DataField>Posting_Date</DataField>
+        </Field>
+        <Field Name="External_Document_No_">
+          <DataField>External_Document_No_</DataField>
+        </Field>
+        <Field Name="compName">
+          <DataField>compName</DataField>
+        </Field>
+        <Field Name="CompanyName_Arabic">
+          <DataField>CompanyName_Arabic</DataField>
+        </Field>
+        <Field Name="compADD">
+          <DataField>compADD</DataField>
+        </Field>
+        <Field Name="compADD2">
+          <DataField>compADD2</DataField>
+        </Field>
+        <Field Name="compVAT">
+          <DataField>compVAT</DataField>
+        </Field>
+        <Field Name="compinfo">
+          <DataField>compinfo</DataField>
+        </Field>
+        <Field Name="accountno">
+          <DataField>accountno</DataField>
+        </Field>
+        <Field Name="BANKName">
+          <DataField>BANKName</DataField>
+        </Field>
+        <Field Name="IBAN">
+          <DataField>IBAN</DataField>
+        </Field>
+        <Field Name="BIC">
+          <DataField>BIC</DataField>
+        </Field>
+        <Field Name="phnno">
+          <DataField>phnno</DataField>
+        </Field>
+        <Field Name="Pincode">
+          <DataField>Pincode</DataField>
+        </Field>
+        <Field Name="compcity">
+          <DataField>compcity</DataField>
+        </Field>
+        <Field Name="homepage">
+          <DataField>homepage</DataField>
+        </Field>
+        <Field Name="country">
+          <DataField>country</DataField>
+        </Field>
+        <Field Name="compemail">
+          <DataField>compemail</DataField>
+        </Field>
+        <Field Name="cust">
+          <DataField>cust</DataField>
+        </Field>
+        <Field Name="custadd1">
+          <DataField>custadd1</DataField>
+        </Field>
+        <Field Name="contactname">
+          <DataField>contactname</DataField>
+        </Field>
+        <Field Name="postcode">
+          <DataField>postcode</DataField>
+        </Field>
+        <Field Name="citycode">
+          <DataField>citycode</DataField>
+        </Field>
+        <Field Name="Taxlbl">
+          <DataField>Taxlbl</DataField>
+        </Field>
+        <Field Name="MAWBMasterAirwayBill">
+          <DataField>MAWBMasterAirwayBill</DataField>
+        </Field>
+        <Field Name="Payment_Mode">
+          <DataField>Payment_Mode</DataField>
+        </Field>
+        <Field Name="paymentreferanceno">
+          <DataField>paymentreferanceno</DataField>
+        </Field>
+        <Field Name="Sell_to_Customer_No_">
+          <DataField>Sell_to_Customer_No_</DataField>
+        </Field>
+        <Field Name="Invoice_No___Cosys_">
+          <DataField>Invoice_No___Cosys_</DataField>
+        </Field>
+        <Field Name="ArabAgent_Name">
+          <DataField>ArabAgent_Name</DataField>
+        </Field>
+        <Field Name="ArabMAWB__Master_Airway_Bill_">
+          <DataField>ArabMAWB__Master_Airway_Bill_</DataField>
+        </Field>
+        <Field Name="ArabHAWBNum">
+          <DataField>ArabHAWBNum</DataField>
+        </Field>
+        <Field Name="ArabName">
+          <DataField>ArabName</DataField>
+        </Field>
+        <Field Name="ArabStreetName">
+          <DataField>ArabStreetName</DataField>
+        </Field>
+        <Field Name="ArabVATNum">
+          <DataField>ArabVATNum</DataField>
+        </Field>
+        <Field Name="ArabTaxInv">
+          <DataField>ArabTaxInv</DataField>
+        </Field>
+        <Field Name="ArabBuyer">
+          <DataField>ArabBuyer</DataField>
+        </Field>
+        <Field Name="ArabSeller">
+          <DataField>ArabSeller</DataField>
+        </Field>
+        <Field Name="ArabEmail">
+          <DataField>ArabEmail</DataField>
+        </Field>
+        <Field Name="ArabCountry">
+          <DataField>ArabCountry</DataField>
+        </Field>
+        <Field Name="ArabCRNumber">
+          <DataField>ArabCRNumber</DataField>
+        </Field>
+        <Field Name="ArabBuildNumeber">
+          <DataField>ArabBuildNumeber</DataField>
+        </Field>
+        <Field Name="ArabPostalCode">
+          <DataField>ArabPostalCode</DataField>
+        </Field>
+        <Field Name="ArabTaxRate">
+          <DataField>ArabTaxRate</DataField>
+        </Field>
+        <Field Name="ArabDeliveredPieced">
+          <DataField>ArabDeliveredPieced</DataField>
+        </Field>
+        <Field Name="ArabTotalPieces">
+          <DataField>ArabTotalPieces</DataField>
+        </Field>
+        <Field Name="ArabStation">
+          <DataField>ArabStation</DataField>
+        </Field>
+        <Field Name="ArabCity">
+          <DataField>ArabCity</DataField>
+        </Field>
+        <Field Name="ArabRate">
+          <DataField>ArabRate</DataField>
+        </Field>
+        <Field Name="ArabWeight">
+          <DataField>ArabWeight</DataField>
+        </Field>
+        <Field Name="ArabDescription">
+          <DataField>ArabDescription</DataField>
+        </Field>
+        <Field Name="ArabDistrict">
+          <DataField>ArabDistrict</DataField>
+        </Field>
+        <Field Name="Consignee_Name">
+          <DataField>Consignee_Name</DataField>
+        </Field>
+        <Field Name="Agent_Name">
+          <DataField>Agent_Name</DataField>
+        </Field>
+        <Field Name="Total_Pieces">
+          <DataField>Total_Pieces</DataField>
+        </Field>
+        <Field Name="Delivered_Pieces">
+          <DataField>Delivered_Pieces</DataField>
+        </Field>
+        <Field Name="buildingNo">
+          <DataField>buildingNo</DataField>
+        </Field>
+        <Field Name="cpostcode">
+          <DataField>cpostcode</DataField>
+        </Field>
+        <Field Name="cemail">
+          <DataField>cemail</DataField>
+        </Field>
+        <Field Name="cvatnumber">
+          <DataField>cvatnumber</DataField>
+        </Field>
+        <Field Name="ccountry">
+          <DataField>ccountry</DataField>
+        </Field>
+        <Field Name="district">
+          <DataField>district</DataField>
+        </Field>
+        <Field Name="cdistrict">
+          <DataField>cdistrict</DataField>
+        </Field>
+        <Field Name="postal">
+          <DataField>postal</DataField>
+        </Field>
+        <Field Name="countryc">
+          <DataField>countryc</DataField>
+        </Field>
+        <Field Name="arabiccountryc">
+          <DataField>arabiccountryc</DataField>
+        </Field>
+        <Field Name="VAtnumber">
+          <DataField>VAtnumber</DataField>
+        </Field>
+        <Field Name="Consign_Name">
+          <DataField>Consign_Name</DataField>
+        </Field>
+        <Field Name="CArabicAddress">
+          <DataField>CArabicAddress</DataField>
+        </Field>
+        <Field Name="CArabicAddress2">
+          <DataField>CArabicAddress2</DataField>
+        </Field>
+        <Field Name="CArabicDistrict">
+          <DataField>CArabicDistrict</DataField>
+        </Field>
+        <Field Name="ArabicAddress">
+          <DataField>ArabicAddress</DataField>
+        </Field>
+        <Field Name="ArabicAddress2">
+          <DataField>ArabicAddress2</DataField>
+        </Field>
+        <Field Name="ArabicDistrit">
+          <DataField>ArabicDistrit</DataField>
+        </Field>
+        <Field Name="CArabicCity">
+          <DataField>CArabicCity</DataField>
+        </Field>
+        <Field Name="CCRNo_">
+          <DataField>CCRNo_</DataField>
+        </Field>
+        <Field Name="districtc">
+          <DataField>districtc</DataField>
+        </Field>
+        <Field Name="cityc">
+          <DataField>cityc</DataField>
+        </Field>
+        <Field Name="buildingc">
+          <DataField>buildingc</DataField>
+        </Field>
+        <Field Name="buyerc">
+          <DataField>buyerc</DataField>
+        </Field>
+        <Field Name="Station">
+          <DataField>Station</DataField>
+        </Field>
+        <Field Name="HMAWBMasterAirwayBill">
+          <DataField>HMAWBMasterAirwayBill</DataField>
+        </Field>
+        <Field Name="BOID">
+          <DataField>BOID</DataField>
+        </Field>
+        <Field Name="TotalAmount">
+          <DataField>TotalAmount</DataField>
+        </Field>
+        <Field Name="TotalVAT">
+          <DataField>TotalVAT</DataField>
+        </Field>
+        <Field Name="AmountExcVAT">
+          <DataField>AmountExcVAT</DataField>
+        </Field>
+        <Field Name="ArabicInvoiceNo">
+          <DataField>ArabicInvoiceNo</DataField>
+        </Field>
+        <Field Name="ArabicDate">
+          <DataField>ArabicDate</DataField>
+        </Field>
+        <Field Name="ArabicSRNo">
+          <DataField>ArabicSRNo</DataField>
+        </Field>
+        <Field Name="ArabicTaxableAmount">
+          <DataField>ArabicTaxableAmount</DataField>
+        </Field>
+        <Field Name="ArabicTotal">
+          <DataField>ArabicTotal</DataField>
+        </Field>
+        <Field Name="ArabicBankDetail">
+          <DataField>ArabicBankDetail</DataField>
+        </Field>
+        <Field Name="ArabicBankName">
+          <DataField>ArabicBankName</DataField>
+        </Field>
+        <Field Name="ArabicBankNameArabic">
+          <DataField>ArabicBankNameArabic</DataField>
+        </Field>
+        <Field Name="ArabicAccountName">
+          <DataField>ArabicAccountName</DataField>
+        </Field>
+        <Field Name="ArabicAccountNumber">
+          <DataField>ArabicAccountNumber</DataField>
+        </Field>
+        <Field Name="ArabicIBAN">
+          <DataField>ArabicIBAN</DataField>
+        </Field>
+        <Field Name="ArabicBIC">
+          <DataField>ArabicBIC</DataField>
+        </Field>
+        <Field Name="cust2">
+          <DataField>cust2</DataField>
+        </Field>
+        <Field Name="custadd2">
+          <DataField>custadd2</DataField>
+        </Field>
+        <Field Name="district2">
+          <DataField>district2</DataField>
+        </Field>
+        <Field Name="city2">
+          <DataField>city2</DataField>
+        </Field>
+        <Field Name="building2">
+          <DataField>building2</DataField>
+        </Field>
+        <Field Name="buyer2">
+          <DataField>buyer2</DataField>
+        </Field>
+        <Field Name="postal2">
+          <DataField>postal2</DataField>
+        </Field>
+        <Field Name="country2">
+          <DataField>country2</DataField>
+        </Field>
+        <Field Name="vatnumber2">
+          <DataField>vatnumber2</DataField>
+        </Field>
+        <Field Name="email2">
+          <DataField>email2</DataField>
+        </Field>
+        <Field Name="arabicname">
+          <DataField>arabicname</DataField>
+        </Field>
+        <Field Name="arabicadd">
+          <DataField>arabicadd</DataField>
+        </Field>
+        <Field Name="arabicdisct">
+          <DataField>arabicdisct</DataField>
+        </Field>
+        <Field Name="arabiccity">
+          <DataField>arabiccity</DataField>
+        </Field>
+        <Field Name="arabiccountry">
+          <DataField>arabiccountry</DataField>
+        </Field>
+        <Field Name="No_">
+          <DataField>No_</DataField>
+        </Field>
+        <Field Name="Unit_Price">
+          <DataField>Unit_Price</DataField>
+        </Field>
+        <Field Name="Unit_PriceFormat">
+          <DataField>Unit_PriceFormat</DataField>
+        </Field>
+        <Field Name="Description">
+          <DataField>Description</DataField>
+        </Field>
+        <Field Name="Quantity">
+          <DataField>Quantity</DataField>
+        </Field>
+        <Field Name="QuantityFormat">
+          <DataField>QuantityFormat</DataField>
+        </Field>
+        <Field Name="Gross_Weight">
+          <DataField>Gross_Weight</DataField>
+        </Field>
+        <Field Name="Gross_WeightFormat">
+          <DataField>Gross_WeightFormat</DataField>
+        </Field>
+        <Field Name="Amount">
+          <DataField>Amount</DataField>
+        </Field>
+        <Field Name="AmountFormat">
+          <DataField>AmountFormat</DataField>
+        </Field>
+        <Field Name="Amount_Including_VAT">
+          <DataField>Amount_Including_VAT</DataField>
+        </Field>
+        <Field Name="Amount_Including_VATFormat">
+          <DataField>Amount_Including_VATFormat</DataField>
+        </Field>
+        <Field Name="VAT_Base_Amount">
+          <DataField>VAT_Base_Amount</DataField>
+        </Field>
+        <Field Name="VAT_Base_AmountFormat">
+          <DataField>VAT_Base_AmountFormat</DataField>
+        </Field>
+        <Field Name="VAT__">
+          <DataField>VAT__</DataField>
+        </Field>
+        <Field Name="VAT__Format">
+          <DataField>VAT__Format</DataField>
+        </Field>
+        <Field Name="GetLineAmountExclVAT">
+          <DataField>GetLineAmountExclVAT</DataField>
+        </Field>
+        <Field Name="GetLineAmountExclVATFormat">
+          <DataField>GetLineAmountExclVATFormat</DataField>
+        </Field>
+        <Field Name="GetLineAmountInclVAT">
+          <DataField>GetLineAmountInclVAT</DataField>
+        </Field>
+        <Field Name="GetLineAmountInclVATFormat">
+          <DataField>GetLineAmountInclVATFormat</DataField>
+        </Field>
+        <Field Name="CurrencyText">
+          <DataField>CurrencyText</DataField>
+        </Field>
+        <Field Name="Weight__Pcs_Gross_WT_">
+          <DataField>Weight__Pcs_Gross_WT_</DataField>
+        </Field>
+        <Field Name="Weight__Pcs_Gross_WT_Format">
+          <DataField>Weight__Pcs_Gross_WT_Format</DataField>
+        </Field>
+        <Field Name="AD">
+          <DataField>AD</DataField>
+        </Field>
+      </Fields>
+      <Query>
+        <DataSourceName>DataSource</DataSourceName>
+        <CommandText />
+      </Query>
+    </DataSet>
+  </DataSets>
+</Report>
